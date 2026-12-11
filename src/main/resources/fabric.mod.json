@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bansword",
+  "version": "${version}",
+  "name": "Ban Sword",
+  "description": "Players drop heads on death. Two heads + a sword on an anvil forges a Ban Sword. Kill the bound player with it and they are banned (or sent to limbo). Collect two heads of the banner to revive their victim.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.bansword.BanSwordMod"]
+  },
+  "mixins": ["bansword.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
